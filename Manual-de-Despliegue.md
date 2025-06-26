@@ -318,26 +318,58 @@ Guarda con `Ctrl + S`.
 
 ---
 
-## 🗄️ CREAR EL SCRIPT DE LA BASE DE DATOS
+### 🗄️ COMO INSTANCIAR DE LA BASE DE DATOS DEL SISTEMA
+
+## Configuración inicial de base de datos
 
 1. Abre **MySQL Workbench 8.0 CE**.
-2. Crea una nueva base de datos llamada `sistema_seguimiento`.
-   - Charset: `utf8mb4`
-   - Collation: `utf8mb4_0900_ai_ci` (u otro equivalente)  
-   > **[Imagen aquí: formulario de creación de BD]**
-3. Haz clic en **Apply**.
-4. Reinicia el programa para ver la nueva BD.
 
-### Crear tablas
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos.png)
+
+2. Crea una nueva base de datos llamada `sistema_seguimiento`.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos2.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos3.png)
+
+3. Configuración de Charset/Collation, selecióna en *Charset:`utf8mb4`* y *Collation:`utf8mb4_0900_ai_ci`*
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos4.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos5.png)
+
+4. Haz clic en **Apply**.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos6.png)
+
+5. Reinicia el programa para ver la nueva BD.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos7.png)
+
+## Ejecutar el script de base de datos
 
 1. Abre Visual Studio Code, carpeta `Base de datos`.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos8.png)
+
 2. Abre el archivo `.sql` que contiene el script.
-3. En Workbench:
-   - Crea nuevo archivo SQL.
-   - Selecciona la BD creada.
-   - Copia y pega el código.
-   - Ejecuta con el botón del rayo.  
-   > **[Imagen aquí: ejecución del script]**
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos9.png)
+
+3. En Workbench crea nuevo archivo SQL y Copia y pega el código.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos10.png)
+
+4. Seleciona la base de datos creada
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos11.png)
+  
+5. Ejecutar el script 
+ 
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos12.png)
+
+> 👤 Al ejecutar el script de la base de datos (`.sql`) se crea un usuario administrador por defecto.  
+> Si vas a desplegar el sistema, es **altamente recomendable cambiar la contraseña de este usuario** inmediatamente después de iniciar sesión por primera vez.
 
 ---
 
