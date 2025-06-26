@@ -62,20 +62,6 @@
 
 ---
 
-## 🔄 CLONACIÓN DEL REPOSITORIO
-
-1. Ingresa al repositorio en GitHub.  
-
-2. Haz clic en el botón verde **Code**.  
-   > **[Imagen aquí: botón Code en GitHub]**
-3. Copia la URL HTTPS.
-4. Abre GitHub Desktop.  
-   > **[Imagen aquí: GitHub Desktop - File > Clone repository]**
-5. Pega la URL y elige la carpeta destino.
-6. Haz clic en **Clone**.
-
----
-
 ## 🔄 Clonación del Repositorio
 
 Sigue los siguientes pasos para clonar el proyecto desde GitHub usando **GitHub Desktop**:
