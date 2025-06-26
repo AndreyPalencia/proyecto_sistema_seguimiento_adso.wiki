@@ -350,7 +350,7 @@ Guarda con `Ctrl + S`.
 
 ---
 
-## 📜 Ejecutar el script de la base de datos
+# 📜 Ejecutar el script de la base de datos
 
 1. Abre **Visual Studio Code** y navega a la carpeta `Base de datos`.
 
@@ -408,13 +408,15 @@ npm run dev
 
 ---
 
-## 🔐 INGRESO AL SISTEMA
+# 🔐 INGRESO AL SISTEMA 
 
 1. Ingrese las credenciales en la pantalla de inicio de sesión.  
-   > 🖼️ *[Imagen aquí: formulario de login]*
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/VerficarEjecucion.png)
 
 2. Si las credenciales son correctas, accederá al sistema.  
-   > 🖼️ *[Imagen aquí: pantalla del sistema]*
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/VerficarEjecucion2.png)
 
 ---
 
