@@ -353,9 +353,11 @@ El sistema está compuesto por una arquitectura de tipo **cliente-servidor** div
 
 ### 🔸 Estructura General
 
-[Frontend - React + Vite] ←→ [Backend - Node.js + Express + Sequelize] ←→ [Base de Datos MySQL]
-↑
-[Socket.IO]
+- **Frontend (Cliente)**
+- **Backend (Servidor de Aplicación)**
+- **Base de Datos (Persistencia)**
+
+<!--Se puede agrear un diagrama más adelante-->
 ---
 
 ## 📂 Documentación del Código Fuente
