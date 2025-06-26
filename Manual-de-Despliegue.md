@@ -152,10 +152,9 @@ Una vez abierto, el proyecto debe tener la siguiente estructura:
 ## 🔧 3. Instalar dependencias del Backend (`/server`)
 
 1. En el panel lateral izquierdo, haz clic derecho sobre la carpeta `server`.
+2. Selecciona:
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio5.png)
-
-2. Selecciona:
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio5.png)
 
@@ -173,10 +172,9 @@ npm install
 ## 🔧 4. Instalar dependencias del Frontend (`/frontend`)
 
 1. En el panel lateral izquierdo, haz clic derecho sobre la carpeta `frontend`.
+2. Selecciona:
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio8.png)
-
-2. Selecciona:
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio9.png)
 
