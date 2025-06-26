@@ -122,3 +122,111 @@ Guarda con `Ctrl + S`.
 
 Crea un archivo `.env` y agrega:
 
+## 🌐 Archivo `.env` del Frontend (Explicación variable por variable)
+
+| Variable                   | Valor (Ejemplo)                 | ¿Para qué sirve?                                                                 |
+|----------------------------|----------------------------------|----------------------------------------------------------------------------------|
+| `VITE_APP_BACKEND_API_URL` | `http://localhost:3000/api`     | URL base del backend que usará el frontend para hacer peticiones HTTP (API).    |
+| `VITE_APP_MODE`            | `development`                   | Indica el modo de ejecución del frontend. Puede ser `development` o `production`.|
+| `VITE_APP_SOCKET_URL`      | `http://localhost:3000`         | Dirección del servidor para establecer conexión con WebSockets (si aplica).     |
+
+Guarda con `Ctrl + S`.
+
+---
+
+## 🗄️ CREAR EL SCRIPT DE LA BASE DE DATOS
+
+1. Abre **MySQL Workbench 8.0 CE**.
+2. Crea una nueva base de datos llamada `sistema_seguimiento`.
+   - Charset: `utf8mb4`
+   - Collation: `utf8mb4_0900_ai_ci` (u otro equivalente)  
+   > **[Imagen aquí: formulario de creación de BD]**
+3. Haz clic en **Apply**.
+4. Reinicia el programa para ver la nueva BD.
+
+### Crear tablas
+
+1. Abre Visual Studio Code, carpeta `Base de datos`.
+2. Abre el archivo `.sql` que contiene el script.
+3. En Workbench:
+   - Crea nuevo archivo SQL.
+   - Selecciona la BD creada.
+   - Copia y pega el código.
+   - Ejecuta con el botón del rayo.  
+   > **[Imagen aquí: ejecución del script]**
+
+---
+
+## ▶️ CÓMO EJECUTAR EL SISTEMA
+
+1. Abre Visual Studio Code.
+2. Abre terminal en `frontend` y `server`.
+3. Ejecuta en cada terminal:
+
+```bash
+npm run dev
+
+
+Guarda con `Ctrl + S`.
+
+---
+
+## 🗄️ CREAR EL SCRIPT DE LA BASE DE DATOS
+
+1. Abre **MySQL Workbench 8.0 CE**.
+2. Crea una nueva base de datos llamada `sistema_seguimiento`.
+   - Charset: `utf8mb4`
+   - Collation: `utf8mb4_0900_ai_ci` (u otro equivalente)  
+   > **[Imagen aquí: formulario de creación de BD]**
+3. Haz clic en **Apply**.
+4. Reinicia el programa para ver la nueva BD.
+
+### Crear tablas
+
+1. Abre Visual Studio Code, carpeta `Base de datos`.
+2. Abre el archivo `.sql` que contiene el script.
+3. En Workbench:
+   - Crea nuevo archivo SQL.
+   - Selecciona la BD creada.
+   - Copia y pega el código.
+   - Ejecuta con el botón del rayo.  
+   > **[Imagen aquí: ejecución del script]**
+
+---
+
+## ▶️ CÓMO EJECUTAR EL SISTEMA
+
+1. Abre Visual Studio Code.
+2. Abre terminal en `frontend` y `server`.
+3. Ejecuta en cada terminal:
+
+```bash
+npm run dev
+
+---
+
+## 🔐 INGRESO AL SISTEMA
+
+1. Ingrese las credenciales en la pantalla de inicio de sesión.  
+   > 🖼️ *[Imagen aquí: formulario de login]*
+
+2. Si las credenciales son correctas, accederá al sistema.  
+   > 🖼️ *[Imagen aquí: pantalla del sistema]*
+
+---
+
+## ❗ ERRORES COMUNES
+
+### 🔑 Error: inicio de sesión fallido (DB_PASS inválido)
+
+- Verifique el archivo `.env` en la carpeta del backend.
+- Asegúrese de que el valor de `DB_PASS` coincida con la contraseña de su usuario en **MySQL Workbench**.
+- Guarde los archivos y reinicie los servidores (frontend y backend) para aplicar los cambios.
+
+---
+
+### 📬 ¿Otro error?
+
+Si encuentra un error que no está en este manual, por favor contacte al equipo de soporte:
+
+**Correo:** `soportesaep@gmail.com`
