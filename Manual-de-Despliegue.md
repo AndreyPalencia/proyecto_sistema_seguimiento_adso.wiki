@@ -428,9 +428,14 @@ npm run dev
 - Asegúrese de que el valor de `DB_PASS` coincida con la contraseña de su usuario en **MySQL Workbench**.
 - Guarde los archivos y reinicie los servidores (frontend y backend) para aplicar los cambios.
 
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Error.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Error2.png)
+
+
 ---
 
-### 📬 ¿Otro error?
+# 📬 ¿Otro error?
 
 Si encuentra un error que no está en este manual, por favor contacte al equipo de soporte:
 
