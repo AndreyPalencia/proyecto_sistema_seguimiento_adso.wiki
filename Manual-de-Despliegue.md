@@ -119,6 +119,32 @@ El repositorio estará clonado en tu equipo y podrás abrirlo con Visual Studio 
 
 ---
 
+# 📦 Cómo instalar las dependencias del sistema SAEP
+
+Esta guía describe paso a paso cómo instalar las dependencias necesarias del backend y del frontend del sistema SAEP utilizando **Visual Studio Code**.
+
+---
+
+## 🧩 1. Abrir el proyecto en Visual Studio Code
+
+1. Abre **Visual Studio Code**.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio.png)
+
+2. Haz clic en el menú
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio2.png)
+
+3. Selecciona la carpeta donde clonaste el proyecto SAEP.
+4. Haz clic en **"Seleccionar carpeta"**.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio3.png)
+
+
+> 🖼️ *[Imagen aquí: abrir carpeta en VS Code]*
+
+---
+
 ## ⚙️ CONFIGURACIÓN DE VARIABLES DE ENTORNO
 
 ### Backend (`server/.env`)
