@@ -19,6 +19,72 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 
 ---
 
+## 🔄 Descripción de Procesos
+
+A continuación, se describen los principales procesos funcionales del sistema **Seguimiento al Aprendiz**, basados en la gestión de fichas, aprendices, agendamientos, seguimiento y descarga de reportes.
+
+---
+
+### 🔹 Proceso 1: Gestión de Fichas y Aprendices
+
+**Objetivo:** Crear o asociar aprendices a una ficha.
+
+**Flujo de proceso:**
+1. El instructor accede al módulo "Fichas".
+2. Selecciona una ficha existente o crea una nueva.
+3. Dentro de la ficha, puede hacer clic en el botón **"Crear Aprendiz"**.
+4. El sistema permite ingresar los datos del aprendiz y lo asocia automáticamente a la ficha.
+5. Alternativamente, si el aprendiz ya existe en el sistema, puede ser buscado y vinculado sin necesidad de crearlo nuevamente.
+
+---
+
+### 🔹 Proceso 2: Agendamiento de visitas
+
+**Objetivo:** Programar visitas de seguimiento para un aprendiz, a través del módulo de calendario.
+
+**Flujo de proceso:**
+1. El instructor accede al módulo "Calendario".
+2. Existen dos variantes del calendario:
+   - **Calendario general por ficha:** se puede seleccionar ficha y aprendiz.
+   - **Calendario interno de ficha:** se accede desde la propia ficha (sin seleccionar ficha explícitamente).
+3. En ambos casos, el instructor selecciona:
+   - Fecha disponible
+   - Lugar de visita
+   - Ficha (si aplica)
+   - Aprendiz
+4. Se guarda la visita programada en el sistema y queda asociada al aprendiz.
+
+---
+
+### 🔹 Proceso 3: Seguimiento al aprendiz
+
+**Objetivo:** Realizar un seguimiento integral al aprendiz con base en evidencias, bitácoras y visitas agendadas.
+
+**Flujo de proceso:**
+1. El instructor accede al módulo "Seguimiento del Aprendiz" desde la ficha correspondiente.
+2. Se muestra una lista detallada del historial del aprendiz que incluye:
+   - Documentos subidos
+   - Bitácoras entregadas
+   - Agendamientos realizados
+3. El instructor puede revisar, validar o actualizar la información registrada por el aprendiz.
+
+---
+
+### 🔹 Proceso 4: Generar y descargar reportes GFPI-F-023 al aprendiz
+
+**Objetivo:** Generar y descargar el reporte **GFPI-F-023: Formato de Planeación, Seguimiento y Evaluación de la Etapa Productiva** correspondiente a un aprendiz.
+
+**Flujo de proceso:**
+1. El instructor accede al módulo de **Fichas**.
+2. Selecciona la ficha correspondiente.
+3. Dentro de la ficha, elige al aprendiz al que desea generar el reporte.
+4. Ingresa al submódulo **"Reportes GFPIF"** del aprendiz.
+5. Se muestra una lista con los reportes generados o disponibles para descarga.
+6. El instructor hace clic en el botón **"Descargar"** asociado al reporte **GFPI-F-023**.
+7. El sistema genera y descarga el archivo automáticamente en formato **Microsoft Word (.docx)**.
+
+---
+
 ## 📊 Diagramas de Casos de Uso
 
 ### 🧑‍💼 Administrador  
