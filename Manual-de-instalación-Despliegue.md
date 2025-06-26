@@ -1,4 +1,15 @@
-# Manual de instalación
+# Manual de instalación/Despliegue
+
+Este manual de instalación está diseñado para guiar paso a paso la configuración completa del entorno necesario para ejecutar el sistema **SAEP** en un entorno local o de producción. A través de este documento aprenderás a:
+
+- Verificar los requisitos de hardware y software necesarios.
+- Clonar correctamente el repositorio del proyecto desde GitHub.
+- Instalar las dependencias del frontend y backend usando Visual Studio Code.
+- Configurar las variables de entorno sensibles del sistema.
+- Instanciar la base de datos con MySQL Workbench.
+- Ejecutar el sistema y verificar su correcto despliegue.
+
+> 💡 Este manual está dirigido tanto a desarrolladores como a técnicos que necesitan poner en funcionamiento el sistema por primera vez o replicarlo en nuevas máquinas.
 
 ---
 
@@ -431,12 +442,3 @@ npm run dev
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Error.png)
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Error2.png)
-
-
----
-
-# 📬 ¿Otro error?
-
-Si encuentra un error que no está en este manual, por favor contacte al equipo de soporte:
-
-**Correo:** `soportesaep@gmail.com`
