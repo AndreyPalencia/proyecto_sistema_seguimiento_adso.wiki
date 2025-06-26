@@ -357,7 +357,52 @@ El sistema está compuesto por una arquitectura de tipo **cliente-servidor** div
 - **Backend (Servidor de Aplicación)**
 - **Base de Datos (Persistencia)**
 
-<!--Se puede agrear un diagrama más adelante-->
+---
+
+## 🚀 Despliegue del Sistema
+
+El sistema está desplegado en producción utilizando una arquitectura dividida en frontend y backend, cada uno con su propia configuración de entorno y herramientas de despliegue.
+
+---
+
+### 🌐 Frontend
+
+- **Plataforma:** [Vercel](https://vercel.com)
+- **Framework:** React 19 + Vite
+- **Despliegue:** El proyecto es subido al repositorio, y Vercel realiza automáticamente el proceso de build (`vite build`) y despliegue desde la carpeta `dist`.
+- **Entorno de producción:** Las variables de entorno se configuran directamente en el dashboard de Vercel (sin necesidad de `.env` local).
+- **Dominio personalizado:**  
+  [`https://sistemacae.com`](https://sistemacae.com)
+
+---
+
+### 🛠️ Backend
+
+- **Servidor:** Servidor compartido con **cPanel**
+- **Tecnología:** Node.js + Express
+- **Manejo del entorno:**  
+  - Las variables sensibles como claves JWT, rutas a la base de datos, etc., se configuran desde el panel de **cPanel → Setup Node.js App**.  
+  - No se utiliza un archivo `.env` en el código fuente, todo se gestiona desde el entorno web.
+- **Despliegue del código:**  
+  - El backend se sube al servidor usando **administrador de archivos de cPanel**.
+  - La aplicación se lanza desde la consola Node.js en cPanel.
+- **Base de datos:**  
+  - Motor: **MySQL**
+  - Ubicación: En el mismo servidor compartido, accesible desde el mismo backend.
+- **Actualizaciones:**  
+  - Se realizan manualmente subiendo nuevos archivos al servidor o sobrescribiendo los existentes por FTP o cPanel.
+
+---
+
+### 🔐 Seguridad y Configuración
+
+- Las claves privadas y configuraciones sensibles están protegidas dentro del entorno de cPanel, sin exponerse en el repositorio.
+- No se usa Docker ni PM2, el backend corre directamente desde el entorno Node.js habilitado en cPanel.
+
+---
+
+<!-- Puedes agregar aquí un diagrama de flujo de despliegue si tienes uno -->
+
 ---
 
 ## 📂 Documentación del Código Fuente
