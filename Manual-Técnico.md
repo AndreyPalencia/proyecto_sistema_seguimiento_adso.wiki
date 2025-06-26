@@ -372,7 +372,7 @@ El sistema está desplegado en producción utilizando una arquitectura dividida 
 - **Despliegue:** El proyecto es subido al repositorio, y Vercel realiza automáticamente el proceso de build (`vite build`) y despliegue desde la carpeta `dist`.
 - **Entorno de producción:** Las variables de entorno se configuran directamente en el dashboard de Vercel (sin necesidad de `.env` local).
 - **Dominio personalizado:**  
-  [`https://sistemacae.com`](https://sistemacae.com)
+  [`https://sistemasaep.com`](https://sistemasaep.com)
 
 ---
 
