@@ -119,7 +119,7 @@ El repositorio estará clonado en tu equipo y podrás abrirlo con Visual Studio 
 
 ---
 
-## 📦 Cómo instalar las dependencias del sistema SAEP
+# 📦 Cómo instalar las dependencias del sistema SAEP
 
 Esta guía describe paso a paso cómo instalar las dependencias necesarias del backend y del frontend del sistema SAEP utilizando **Visual Studio Code**.
 
@@ -189,9 +189,22 @@ npm install
 
 ---
 
-## ⚙️ CONFIGURACIÓN DE VARIABLES DE ENTORNO
+# ⚙️ CONFIGURACIÓN DE VARIABLES DE ENTORNO
 
-### Backend (`server/.env`)
+## Backend (`server/.env`)
+
+### 📁 1. Variables de entorno del Backend (`/server`)
+
+1. Abre Visual Studio Code.
+2. En el explorador lateral, haz clic derecho sobre la carpeta `server`.
+3. Selecciona la opción crear nuevo archivo o new File
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/RepositorioEnv.png)
+4. Nombra el archivo `.env`
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/RepositorioEnv2.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/RepositorioEnv3.png)
+
 
 Crea un archivo llamado `.env` y pega lo siguiente:
 
