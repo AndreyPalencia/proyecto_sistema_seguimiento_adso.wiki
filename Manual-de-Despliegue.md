@@ -318,58 +318,68 @@ Guarda con `Ctrl + S`.
 
 ---
 
-### 🗄️ COMO INSTANCIAR DE LA BASE DE DATOS DEL SISTEMA
+### 🗄️ CÓMO INSTANCIAR LA BASE DE DATOS DEL SISTEMA
 
-## Configuración inicial de base de datos
+## ⚙️ Configuración inicial de la base de datos
 
 1. Abre **MySQL Workbench 8.0 CE**.
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos.png)
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos.png)
 
 2. Crea una nueva base de datos llamada `sistema_seguimiento`.
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos2.png)
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos2.png)
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos3.png)
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos3.png)
 
-3. Configuración de Charset/Collation, selecióna en *Charset:`utf8mb4`* y *Collation:`utf8mb4_0900_ai_ci`*
+3. Configura el **Charset** y **Collation**:
+   - Charset: `utf8mb4`
+   - Collation: `utf8mb4_0900_ai_ci`
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos4.png)
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos4.png)
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos5.png)
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos5.png)
 
-4. Haz clic en **Apply**.
+4. Haz clic en **Apply** para confirmar la creación de la base de datos.
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos6.png)
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos6.png)
 
-5. Reinicia el programa para ver la nueva BD.
+5. Reinicia Workbench para que la base de datos aparezca en la lista.
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos7.png)
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos7.png)
 
-## Ejecutar el script de base de datos
+---
 
-1. Abre Visual Studio Code, carpeta `Base de datos`.
+## 📜 Ejecutar el script de la base de datos
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos8.png)
+1. Abre **Visual Studio Code** y navega a la carpeta `Base de datos`.
 
-2. Abre el archivo `.sql` que contiene el script.
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos8.png)
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos9.png)
+2. Abre el archivo `.sql` que contiene el script con las estructuras necesarias.
 
-3. En Workbench crea nuevo archivo SQL y Copia y pega el código.
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos9.png)
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos10.png)
+3. En Workbench:
+   - Crea un nuevo archivo SQL (query tab).
+   - Copia el contenido del archivo `.sql` desde VS Code y pégalo en el nuevo archivo.
 
-4. Seleciona la base de datos creada
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos10.png)
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos11.png)
-  
-5. Ejecutar el script 
- 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos12.png)
+4. Asegúrate de seleccionar la base de datos `sistema_seguimiento` antes de ejecutar.
 
-> 👤 Al ejecutar el script de la base de datos (`.sql`) se crea un usuario administrador por defecto.  
-> Si vas a desplegar el sistema, es **altamente recomendable cambiar la contraseña de este usuario** inmediatamente después de iniciar sesión por primera vez.
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos11.png)
+
+5. Ejecuta el script haciendo clic en el ícono del rayo ⚡.
+
+   ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/BaseDatos12.png)
+
+---
+
+> 👤 **Nota importante sobre el usuario administrador:**  
+> Al ejecutar el script `.sql` se crea automáticamente un usuario administrador por defecto.  
+> Si vas a utilizar el sistema en producción, es **obligatorio cambiar la contraseña de este usuario** al iniciar sesión por primera vez para evitar riesgos de seguridad.  
+> Este usuario puede utilizarse para ingresar al sistema desde el frontend en `http://localhost:5173` (o la URL correspondiente si está desplegado).
 
 ---
 
