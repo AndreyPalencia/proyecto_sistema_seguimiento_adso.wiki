@@ -117,9 +117,15 @@ Sigue los siguientes pasos para clonar el proyecto desde GitHub usando **GitHub 
 
 - En la parte inferior, selecciona la carpeta donde deseas guardar el proyecto localmente.
 
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT8.png)
+
 ### 7. Haz clic en el botón `Clone`
 
 > Esto comenzará la descarga de los archivos del proyecto en tu computador.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT9.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT10.png)
 
 ### ✅ ¡Listo!
 
