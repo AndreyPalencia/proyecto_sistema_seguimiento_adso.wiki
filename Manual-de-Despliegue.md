@@ -246,15 +246,49 @@ GOOGLE_API_KEY=AIzaSyB_gqQ0PXdFIw2Z4Q312VjbETN8Npq-TBQ
 
 Guarda con `Ctrl + S`.
 
-> 💡 **Sugerencia:** Personaliza los campos como `DB_HOST`, `DB_USER`, `DB_PASS`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, , `FRONTEND_URL` y `GOOGLE_API_KEY` con tus propias credenciales y claves privadas.
+> ⚠️ **Nota importante sobre configuración del `.env`:**  
+> Algunos campos como `DB_HOST`, `DB_USER`, `DB_PASS`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `FRONTEND_URL` y `GOOGLE_API_KEY` **deben ser personalizados** con tus credenciales y valores reales según el entorno donde estés trabajando.
+>
+> 🔐 El valor `SECRET_JWT_KEY` se utiliza para firmar y verificar los tokens de sesión (JWT). Si cambias esta clave **después de haber iniciado sesión o creado usuarios**, **los tokens anteriores dejarán de funcionar** y todos los usuarios deberán volver a iniciar sesión.  
+> - **En entorno de desarrollo**, puedes regenerar esta clave sin problema si reinicias o borras los tokens.  
+> - **En producción**, debes mantener esta clave estable o aplicar una rotación segura para no invalidar accesos.
+>
+> 🌐 La variable `FRONTEND_URL` también debe ajustarse según el entorno:
+> - Si trabajas **en local**, usa:
+>   ```
+>   FRONTEND_URL=http://localhost:5173
+>   ```
+> - Si vas a hacer un **despliegue**, coloca la URL pública del frontend (por ejemplo):
+>   ```
+>   FRONTEND_URL=https://sistemasaep.com
+>   ```
+> Es importante que esta URL coincida con la dirección desde donde se cargará el frontend, ya que el backend la usará para validar origenes (por ejemplo, en CORS o redirecciones).
+>
+> ✅ Para iniciar sesión desde el frontend, abre el navegador en:  
+> `http://localhost:5173` (o la URL que corresponda según tu caso)  
+> Utiliza las credenciales del usuario administrador que se inserta automáticamente desde el script SQL de la base de datos.
 
 
 ### Frontend (`frontend/.env`)
 
-Crea un archivo `.env` y agrega:
+### 📁 1. Variables de entorno del Frontend (`/frontend`)
 
-## 🌐 Archivo `.env` del Frontend (Explicación variable por variable)
+1. Abre Visual Studio Code.
+2. En el explorador lateral, haz clic derecho sobre la carpeta `server`.
+3. Selecciona la opción crear nuevo archivo o new File
+4. Nombra el archivo `.env`
 
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/RepositorioEnv4.png)
+
+## 🌐 2. Archivo `.env` del Frontend (Explicación variable por variable)
+
+Una vez creado el archivo .env, copia y pega las siguientes variables. Aquí se explica qué significa cada una:
+
+```env
+VITE_APP_BACKEND_API_URL=https://apiandrey.jsebastiandq.com
+VITE_APP_MODE=development   
+VITE_APP_SOCKET_URL=https://apiandrey.jsebastiandq.com
+```
 | Variable                   | Valor (Ejemplo)                 | ¿Para qué sirve?                                                                 |
 |----------------------------|----------------------------------|----------------------------------------------------------------------------------|
 | `VITE_APP_BACKEND_API_URL` | `http://localhost:3000/api`     | URL base del backend que usará el frontend para hacer peticiones HTTP (API).    |
@@ -262,6 +296,26 @@ Crea un archivo `.env` y agrega:
 | `VITE_APP_SOCKET_URL`      | `http://localhost:3000`         | Dirección del servidor para establecer conexión con WebSockets (si aplica).     |
 
 Guarda con `Ctrl + S`.
+
+> 📌 **Nota sobre variables de entorno del frontend:**  
+> Los valores de las variables en el archivo `.env` del frontend deben adaptarse según el entorno donde se va a ejecutar la aplicación.
+>
+> - Si estás trabajando **en local**, usa URLs con `http://localhost` y los puertos correctos que esté usando tu backend (`3000`, por ejemplo):
+>   ```env
+>   VITE_APP_BACKEND_API_URL=http://localhost:3000/api
+>   VITE_APP_SOCKET_URL=http://localhost:3000
+>   ```
+>
+> - Si vas a hacer un **despliegue en la nube o servidor externo**, asegúrate de:
+>   - Usar una URL pública válida, como:
+>     ```env
+>     VITE_APP_BACKEND_API_URL=https://api.tuservidor.com
+>     VITE_APP_SOCKET_URL=https://api.tuservidor.com
+>     ```
+>   - Que el backend tenga configurado correctamente **CORS** para aceptar peticiones desde el dominio del frontend.
+>
+> El valor de `VITE_APP_MODE` puede mantenerse en `development` para pruebas o cambiarse a `production` si haces una build para producción, aunque Vite lo ajusta automáticamente según el comando usado (`vite build` o `vite dev`).
+
 
 ---
 
@@ -299,6 +353,8 @@ npm run dev
 ```
 
 Guarda con `Ctrl + S`.
+
+
 
 ---
 
