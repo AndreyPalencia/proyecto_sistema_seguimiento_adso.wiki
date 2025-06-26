@@ -1,0 +1,288 @@
+# 📘 Manual Técnico
+
+## 📌 Alcance
+
+El propósito de este manual técnico es proporcionar una guía detallada sobre la arquitectura, configuración, funcionamiento interno y mantenimiento del sistema desarrollado. Está dirigido principalmente a desarrolladores, ingenieros de software y personal técnico que requiera comprender, modificar o extender la funcionalidad del sistema.
+
+---
+
+## ✅ Qué cubre y no cubre este documento
+
+### ✔️ Cubre:
+- Comprender la estructura y tecnologías del frontend y backend.
+- Explicar el funcionamiento de las rutas, controladores, modelos y servicios.
+- Proporcionar ejemplos de uso, rutas críticas y buenas prácticas.
+
+### ❌ No cubre:
+- Facilitar la instalación, configuración y despliegue del sistema.
+- Servir como base para futuras mejoras o mantenimientos.
+
+---
+
+## 📊 Diagramas de Casos de Uso
+
+### 🧑‍💼 Administrador  
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Diagrama%20Casos%20de%20Usos%20Super%20Admin%20Fondo.png)
+
+### 👨‍🏫 Instructor  
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Diagrama%20de%20Casos%20de%20Uso%20Intructor%20de%20Seguimiento%20Fondo.png)
+### 👨‍🎓 Aprendiz  
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Diagrama%20Casos%20de%20Usos%20Aprendiz%20Fondo.png)
+
+---
+
+## 🧩 Diagramas de Clases  
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Diagrama%20de%20Clases%20y%20Objetos.png)
+
+---
+
+## 🧬 Modelo Relacional de la Base de Datos  
+<!-- TODO: Insertar imagen del modelo relacional aquí -->
+
+---
+
+## 📂 Explicación de Tablas
+
+### `usuario`
+- Contiene la información de los usuarios (aprendices, instructores, administradores, etc.).
+- Se relaciona con `ficha_aprendiz` mediante `id_usuario`.
+- Se conecta con `notificación`.
+
+### `ficha_aprendiz`
+- Conecta un aprendiz (`id_usuario`) con su ficha académica (`id_ficha`) y la empresa donde realiza prácticas (`id_empresa`).
+- Relacionada con casi todas las demás tablas (`agendamiento`, `reporte`, `documento`, `bitácora`, `observación`).
+
+### `ficha`
+- Información sobre la ficha académica: programa, fechas de etapa productiva, instructor asignado (`id_instructor`, que viene de usuario).
+- Relacionada con `ficha_aprendiz`.
+
+### `empresa`
+- Información de la empresa donde el aprendiz realiza su etapa productiva.
+- Relacionada con `ficha_aprendiz`.
+
+### `bitácora`
+- Registro de actividades o eventos del aprendiz.
+- Relacionada con `ficha_aprendiz`.
+
+### `observación`
+- Observaciones individuales hechas al aprendiz.
+- Relacionada con `ficha_aprendiz`.
+
+### `reporte_gfpi`
+- Reportes diversos sobre el aprendiz, las bitácoras o visitas.
+- Relacionada con `ficha_aprendiz`.
+
+### `documento`
+- Documentos que se cargan y asocian al aprendiz.
+- Relacionada con `ficha_aprendiz`.
+
+### `agendamiento`
+- Registra los agendamientos para las visitas con sus diferentes estados (cancelada, realizada, etc.).
+- Relacionado con `ficha_aprendiz` y `usuario` (como `id_instructor`).
+
+### `notificación`
+- Notificaciones enviadas a usuarios (como alertas del sistema).
+- Relacionada con `usuario`.
+
+---
+
+## 👥 Administración de Usuarios
+
+- **Creación de usuarios**: el administrador puede crear cualquier tipo de usuario; el instructor solo puede crear aprendices.
+- **Editar usuario**: cualquier usuario autenticado puede editar su información personal; solo el administrador puede cambiar el estado del usuario.
+- **Eliminar usuario**: no se eliminan usuarios, solo se cambia su estado a inactivo (solo el administrador puede hacerlo).
+
+---
+
+## 🛡 Roles Existentes y Permisos
+
+### Administrador
+- Acceso total a todas las funcionalidades y vistas del sistema.
+
+### Instructor
+- Puede crear aprendices, crear y aceptar visitas, revisar bitácoras, generar reportes, y gestionar agendamientos.
+
+### Aprendiz
+- Puede solicitar y visualizar visitas, subir bitácoras y documentos, y ver su información relacionada.
+
+---
+
+## 👤 Qué módulo gestiona los usuarios
+
+- **Administrador**: módulo `usuario`.
+- **Instructor**: módulo `ficha-aprendiz`.
+
+---
+
+## 🛠 Tecnologías Usadas
+
+### Frontend
+- **React 19**
+- **Vite**
+- **Material UI (MUI)**
+- **React Router DOM**
+- **React Hook Form + Zod**
+- **FullCalendar**
+- **Day.js**
+- **Notistack**
+- **Socket.IO Client**
+- **Axios**
+
+### Backend
+- **Node.js**
+- **Express**
+- **Sequelize**
+- **MySQL2**
+- **Socket.IO**
+- **JWT (jsonwebtoken)**
+- **BcryptJS**
+- **Multer**
+- **PDFKit / Docxtemplater / Archiver**
+- **Nodemailer**
+- **dotenv**
+
+---
+
+## 🔁 Comunicación en Tiempo Real
+
+- **Socket.IO** (cliente y servidor): permite notificaciones instantáneas y actualizaciones en vivo.
+
+---
+
+## 📁 Archivos y Documentos
+
+- **Multer**: subida de archivos.
+- **PDFKit / Docxtemplater**: generación de PDF y Word.
+- **Archiver**: compresión en ZIP.
+
+---
+
+## 🔒 Seguridad
+
+- **JWT**: autenticación por tokens.
+- **BcryptJS**: encriptación de contraseñas.
+- **CORS / Cookie Parser / DomPurify**: protección XSS y manejo de cookies.
+
+---
+
+## 🧑‍💻 Lenguajes de Programación
+
+| Categoría     | Lenguaje            | Uso Principal                       |
+|---------------|---------------------|-------------------------------------|
+| Frontend      | JavaScript / JSX    | Interfaz de usuario (React)         |
+| Backend       | JavaScript (ESM)    | Lógica del servidor (Node.js)       |
+| Base de Datos | SQL (MySQL)         | Consultas y estructura de la DB     |
+
+---
+
+## 📦 Frameworks y Librerías
+
+| Framework / Librería    | Función                                      |
+|-------------------------|----------------------------------------------|
+| React                   | Construcción de la interfaz web              |
+| Vite                    | Servidor de desarrollo rápido                |
+| Material UI (MUI)       | Componentes visuales                         |
+| React Router DOM        | Navegación entre páginas                     |
+| React Hook Form + Zod   | Formularios con validación                   |
+| FullCalendar            | Calendario interactivo                       |
+| Axios                   | Cliente HTTP                                 |
+| Socket.IO Client        | Comunicación en tiempo real                  |
+
+---
+
+## 🧮 Base de Datos
+
+| Tecnología     | Rol                                           |
+|----------------|-----------------------------------------------|
+| MySQL          | Base de datos relacional                      |
+| MySQL2         | Conexión desde Node.js                        |
+| Sequelize      | ORM que mapea modelos JS a tablas SQL        |
+
+---
+
+## 📦 Dependencias de Producción (`dependencies`) en Backend
+
+| Paquete                         | Versión     | Uso en el sistema                                                                 |
+|--------------------------------|-------------|-----------------------------------------------------------------------------------|
+| archiver                       | ^7.0.1      | Crear archivos `.zip`, usado para exportar documentos comprimidos                |
+| axios                          | ^1.10.0     | Cliente HTTP, usado para consumir APIs (ej. microservicios o auto-peticiones)     |
+| bcryptjs                       | ^2.4.3      | Encriptación de contraseñas                                                       |
+| cookie-parser                  | ^1.4.7      | Leer cookies de las solicitudes HTTP                                              |
+| cors                           | ^2.8.5      | Permitir peticiones cross-origin (de frontend a backend)                         |
+| crypto                         | ^1.0.1      | Funciones criptográficas (firmas, hash, generación de claves)                     |
+| date-fns                       | ^4.1.0      | Manipulación de fechas (formateo, cálculos)                                       |
+| docxtemplater                  | ^3.61.1     | Generación de archivos `.docx` con plantillas dinámicas                          |
+| docxtemplater-image-module-free| ^1.1.1      | Módulo para insertar imágenes en documentos `.docx` generados                    |
+| dotenv                         | ^16.4.5     | Carga variables de entorno desde archivos `.env`                                  |
+| express                        | ^4.21.1     | Framework web principal para construir las APIs                                   |
+| jsonwebtoken                   | ^9.0.2      | Autenticación y autorización mediante tokens JWT                                  |
+| mime-types                     | ^3.0.1      | Identificación de tipos MIME (PDF, imágenes, etc.)                                |
+| multer                         | ^1.4.5-lts.1| Middleware para manejo de subida de archivos (upload)                             |
+| mysql2                         | ^3.12.0     | Cliente para conectar Node.js con bases de datos MySQL                           |
+| nodemailer                     | ^6.10.0     | Envío de correos electrónicos desde el servidor                                   |
+| pdfkit                         | ^0.17.0     | Generación de archivos PDF de forma programática                                  |
+| pizzip                         | ^3.1.8      | Librería ZIP para uso con `docxtemplater`                                         |
+| sequelize                      | ^6.37.5     | ORM para mapear objetos JavaScript a tablas SQL                                   |
+| socket.io                      | ^4.8.1      | Comunicación en tiempo real vía WebSocket                                         |
+
+---
+
+## 🛠 Dependencias de Desarrollo (`devDependencies`) en Backend
+
+| Paquete    | Versión   | Uso en el sistema                                              |
+|------------|-----------|----------------------------------------------------------------|
+| nodemon    | ^3.1.7    | Reinicia el servidor automáticamente al detectar cambios       |
+
+---
+
+## 📦 Dependencias de Producción (`dependencies`) en Frontend
+
+
+| Paquete                      | Versión     | Uso en el sistema                                                  |
+|-----------------------------|-------------|---------------------------------------------------------------------|
+| @emotion/react              | ^11.14.0    | Estilos CSS-in-JS para componentes React                           |
+| @emotion/styled             | ^11.14.0    | Sintaxis `styled` para definir componentes con estilos             |
+| @fullcalendar/interaction   | ^6.1.15     | Soporte para interacción (drag, select) en FullCalendar            |
+| @fullcalendar/list          | ^6.1.15     | Vista tipo lista para eventos en FullCalendar                      |
+| @fullcalendar/react         | ^6.1.15     | Integración de FullCalendar con React                              |
+| @fullcalendar/timegrid      | ^6.1.15     | Vista semanal/diaria en FullCalendar                               |
+| @hookform/resolvers         | ^5.0.1      | Conectores entre `React Hook Form` y validadores externos como Zod |
+| @mui/icons-material         | ^6.4.11     | Iconos de Material Design listos para usar                         |
+| @mui/material               | ^6.4.11     | Componentes visuales de Material UI                                |
+| axios                       | ^1.7.9      | Cliente HTTP para consumo de APIs REST                             |
+| dayjs                       | ^1.11.13    | Manipulación de fechas y horas                                     |
+| dompurify                   | ^3.2.6      | Sanitizador de HTML (prevención XSS)                               |
+| notistack                   | ^3.0.2      | Sistema de notificaciones tipo snackbar con MUI                    |
+| react                       | ^19.0.0     | Librería base para construir interfaces de usuario                 |
+| react-dom                   | ^19.0.0     | Renderizado de componentes React en el DOM                         |
+| react-hook-form             | ^7.55.0     | Manejo de formularios eficiente con validación                     |
+| react-icons                 | ^5.5.0      | Biblioteca de iconos populares (FontAwesome, Material, etc.)       |
+| react-router-dom            | ^7.2.0      | Navegación y ruteo en aplicaciones React                           |
+| socket.io-client            | ^4.8.1      | Comunicación en tiempo real con el backend vía WebSocket           |
+| timezone                    | ^1.0.23     | Manejo de zonas horarias (limitado)                                |
+| utc                         | ^0.1.0      | Utilidades para fechas en UTC (ligero y simple)                    |
+| zod                         | ^3.24.2     | Validación de datos y esquemas, usado con formularios              |
+
+---
+
+## 🛠 Dependencias de Desarrollo (`devDependencies`) en Frontend
+
+| Paquete                      | Versión     | Uso en el sistema                                                  |
+|-----------------------------|-------------|---------------------------------------------------------------------|
+| @eslint/js                  | ^9.19.0     | Configuración base de ESLint para JS moderno                       |
+| @types/react                | ^19.0.8     | Tipado TypeScript para React (aunque no uses TS explícitamente)   |
+| @types/react-dom            | ^19.0.3     | Tipado TypeScript para `react-dom`                                |
+| @vitejs/plugin-react-swc    | ^3.5.0      | Plugin para usar React con Vite y el compilador SWC               |
+| eslint                      | ^9.19.0     | Análisis estático de código JavaScript                            |
+| eslint-plugin-react         | ^7.37.4     | Reglas específicas de ESLint para React                           |
+| eslint-plugin-react-hooks   | ^5.0.0      | Reglas para el uso correcto de Hooks en React                     |
+| eslint-plugin-react-refresh | ^0.4.18     | Soporte para recarga en caliente (`React Refresh`)                |
+| globals                     | ^15.14.0    | Define variables globales reconocidas por ESLint                  |
+| vite                        | ^6.1.0      | Empaquetador y servidor de desarrollo ultrarrápido                |
+
+---
+
+## 🗂 Estructura del Código Fuente
+
+### Frontend
+
