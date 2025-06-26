@@ -119,7 +119,7 @@ El repositorio estará clonado en tu equipo y podrás abrirlo con Visual Studio 
 
 ---
 
-# 📦 Cómo instalar las dependencias del sistema SAEP
+## 📦 Cómo instalar las dependencias del sistema SAEP
 
 Esta guía describe paso a paso cómo instalar las dependencias necesarias del backend y del frontend del sistema SAEP utilizando **Visual Studio Code**.
 
