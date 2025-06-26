@@ -202,7 +202,7 @@ Guarda con `Ctrl + S`.
 
 ```bash
 npm run dev
-
+```
 ---
 
 ## 🔐 INGRESO AL SISTEMA
