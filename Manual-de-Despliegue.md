@@ -65,6 +65,7 @@
 ## 🔄 CLONACIÓN DEL REPOSITORIO
 
 1. Ingresa al repositorio en GitHub.  
+
 2. Haz clic en el botón verde **Code**.  
    > **[Imagen aquí: botón Code en GitHub]**
 3. Copia la URL HTTPS.
@@ -75,19 +76,48 @@
 
 ---
 
-## 📦 CÓMO INSTALAR LAS DEPENDENCIAS
+## 🔄 Clonación del Repositorio
 
-1. Abre Visual Studio Code.
-2. Ve a **File > Open folder** y selecciona el proyecto.  
-   > **[Imagen aquí: Selección de carpeta en VS Code]**
-3. Para instalar el Backend:
-   - Haz clic derecho en la carpeta `server` > **Open in integrated terminal**
-   - Escribe: `npm install` y presiona Enter  
-   > **[Imagen aquí: terminal con npm install]**
-4. Para el Frontend:
-   - Haz clic derecho en la carpeta `frontend` > **Open in integrated terminal**
-   - Escribe: `npm install` y presiona Enter  
-   > **[Imagen aquí: instalación exitosa]**
+Sigue los siguientes pasos para clonar el proyecto desde GitHub usando **GitHub Desktop**:
+
+### 1. Accede al repositorio en GitHub
+
+- Abre tu navegador y dirígete al repositorio del proyecto.
+
+### 2. Haz clic en el botón verde `<> Code`
+
+- Asegúrate de que esté seleccionada la opción `HTTPS`.
+- Haz clic en el ícono para copiar el enlace del repositorio.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT2.png)
+
+
+### 3. Copia el enlace bajo la pestaña `HTTPS`
+
+
+
+### 4. Abre la aplicación **GitHub Desktop**
+
+> Si no la tienes instalada, puedes descargarla desde:  
+👉 [https://desktop.github.com](https://desktop.github.com)
+
+### 5. En el menú, ve a `File > Clone Repository...`
+
+> 🖼️ *[Imagen aquí: menú File > Clone repository]*
+
+### 6. En el campo de URL, pega el enlace del repositorio
+
+- En la parte inferior, selecciona la carpeta donde deseas guardar el proyecto localmente.
+
+### 7. Haz clic en el botón `Clone`
+
+> Esto comenzará la descarga de los archivos del proyecto en tu computador.
+
+### ✅ ¡Listo!
+
+El repositorio estará clonado en tu equipo y podrás abrirlo con Visual Studio Code o cualquier editor.
 
 ---
 
