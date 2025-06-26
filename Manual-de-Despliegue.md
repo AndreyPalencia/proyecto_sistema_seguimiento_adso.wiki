@@ -316,46 +316,6 @@ Guarda con `Ctrl + S`.
 >
 > El valor de `VITE_APP_MODE` puede mantenerse en `development` para pruebas o cambiarse a `production` si haces una build para producción, aunque Vite lo ajusta automáticamente según el comando usado (`vite build` o `vite dev`).
 
-
----
-
-## 🗄️ CREAR EL SCRIPT DE LA BASE DE DATOS
-
-1. Abre **MySQL Workbench 8.0 CE**.
-2. Crea una nueva base de datos llamada `sistema_seguimiento`.
-   - Charset: `utf8mb4`
-   - Collation: `utf8mb4_0900_ai_ci` (u otro equivalente)  
-   > **[Imagen aquí: formulario de creación de BD]**
-3. Haz clic en **Apply**.
-4. Reinicia el programa para ver la nueva BD.
-
-### Crear tablas
-
-1. Abre Visual Studio Code, carpeta `Base de datos`.
-2. Abre el archivo `.sql` que contiene el script.
-3. En Workbench:
-   - Crea nuevo archivo SQL.
-   - Selecciona la BD creada.
-   - Copia y pega el código.
-   - Ejecuta con el botón del rayo.  
-   > **[Imagen aquí: ejecución del script]**
-
----
-
-## ▶️ CÓMO EJECUTAR EL SISTEMA
-
-1. Abre Visual Studio Code.
-2. Abre terminal en `frontend` y `server`.
-3. Ejecuta en cada terminal:
-
-```bash
-npm run dev
-```
-
-Guarda con `Ctrl + S`.
-
-
-
 ---
 
 ## 🗄️ CREAR EL SCRIPT DE LA BASE DE DATOS
