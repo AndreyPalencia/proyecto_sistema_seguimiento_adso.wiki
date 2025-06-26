@@ -140,8 +140,38 @@ Esta guía describe paso a paso cómo instalar las dependencias necesarias del b
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio3.png)
 
+---
 
-> 🖼️ *[Imagen aquí: abrir carpeta en VS Code]*
+## 🗂️ 2. Estructura esperada del proyecto
+
+Una vez abierto, el proyecto debe tener la siguiente estructura:
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio4.png)
+
+- `frontend`: contiene el código del cliente (React con Vite).
+- `server`: contiene el código del servidor (Node.js + Express).
+
+---
+
+## 🔧 3. Instalar dependencias del Backend (`/server`)
+
+1. En el panel lateral izquierdo, haz clic derecho sobre la carpeta `server`.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio5.png)
+
+2. Selecciona:
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio5.png)
+
+3. Se abrirá una terminal en la parte inferior. Escribe el siguiente comando:
+
+```bash
+npm install
+```
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio6.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio7.png)
 
 ---
 
