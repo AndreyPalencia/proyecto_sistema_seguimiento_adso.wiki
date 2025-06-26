@@ -32,13 +32,12 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 ---
 
 ## 🧩 Diagramas de Clases  
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Diagrama%20de%20Clases%20y%20Objetos.png)
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Diagrama%20de%20Clases%20%20y%20Objetos.png)
 
 ---
 
 ## 🧬 Modelo Relacional de la Base de Datos  
-<!-- TODO: Insertar imagen del modelo relacional aquí -->
-
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/SAEP.png)
 ---
 
 ## 📂 Explicación de Tablas
@@ -68,7 +67,7 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 - Observaciones individuales hechas al aprendiz.
 - Relacionada con `ficha_aprendiz`.
 
-### `reporte_gfpi`
+### `reporte_gfipf`
 - Reportes diversos sobre el aprendiz, las bitácoras o visitas.
 - Relacionada con `ficha_aprendiz`.
 
@@ -282,7 +281,65 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 
 ---
 
-## 🗂 Estructura del Código Fuente
+## 📂 Documentación del Código Fuente
 
-### Frontend
+![]()
+![]()
+![]()
+### 🖥️ Frontend (`/frontend`)
+
+#### `public/`
+- Archivos estáticos accesibles directamente desde el navegador (logos, íconos, etc).
+
+#### `src/`
+- Carpeta principal que contiene toda la lógica y estructura del sistema React.
+
+| Carpeta          | Descripción                                                                 |
+|------------------|-----------------------------------------------------------------------------|
+| `components/`    | Componentes reutilizables. Incluye formularios, tablas, `ProtectedRoute`.   |
+| `context/`       | Define contextos globales: `authContext`, `paginadorContext`, `headerContext`. |
+| `hook/`          | Custom hooks que usan servicios. Manejan peticiones al backend eficientemente. |
+| `layout/`        | Plantillas generales como `LoginLayout`.                                   |
+| `pages/`         | Vistas principales del sistema, organizadas por rol (Admin, Instructor, etc). |
+| `routes/`        | Configura navegación con `react-router-dom`.                               |
+| `schemas/`       | Validaciones de formularios con Zod.                                       |
+| `services/`      | Funciones que hacen peticiones al backend usando Axios. Divididas por modelo. |
+| `style/`         | Estilos globales del sistema.                                               |
+| `utils/`         | Funciones auxiliares generales.                                             |
+
+---
+
+### 🖧 Backend (`/server`)
+
+| Carpeta             | Descripción                                                                 |
+|---------------------|-----------------------------------------------------------------------------|
+| `authentication/`   | Lógica de login, validación de usuarios, generación y verificación de JWT. |
+| `config/`           | Configuraciones globales: conexión a base de datos, configuración de Multer. |
+| `controllers/`      | CRUDs y acciones del sistema divididas por modelo.                         |
+| `services/`         | Lógica de negocio y conexión directa con la base de datos.                 |
+| `models/`           | Modelos de Sequelize que representan tablas SQL.                           |
+| `routes/`           | Define los endpoints REST y enlaza con controladores.                      |
+| `middlewares/`      | Funciones intermedias como `verifyToken`, validaciones, etc.               |
+| `templates/`        | Plantillas base para generación de archivos Word/PDF.                      |
+| `upload/`           | Carpeta para almacenar archivos subidos.                                  |
+| `utils/`            | Funciones auxiliares reutilizables.                                       |
+
+---
+
+### 🧾 Archivos Clave del Proyecto
+
+#### 🟦 Frontend:
+- `ProtectedRoute`: protege rutas privadas según el rol.
+- `RouteLoader`: carga datos necesarios antes de renderizar la ruta.
+- `useLoadDataOnRouteMatch`: sincroniza datos con rutas dinámicas.
+- `useSyncSidebarWithRoute`: sincroniza vista del sidebar según URL.
+- `Axios`: configuración general para llamadas a la API.
+
+#### 🟨 Backend:
+- `base_datos.js`: configuración de Sequelize y conexión MySQL.
+- `multerConfig.js`: configuración del middleware Multer para manejo de archivos.
+- `loginUser.js`: autenticación y generación de token.
+- `verifyToken.js`: middleware para validar JWT.
+
+
 
