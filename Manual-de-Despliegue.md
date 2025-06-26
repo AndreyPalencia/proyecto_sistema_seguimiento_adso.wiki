@@ -214,15 +214,15 @@ Una vez creado el archivo `.env`, copia y pega las siguientes variables. Aquí s
 NODE_ENV = development
 DB_HOST = localhost
 DB_USER = root
-DB_PASS = AnDrEy200509
+DB_PASS = PassWordBD
 DB_NAME = sistema_seguimiento
 SECRET_JWT_KEY = raN{h)LtaDii2iD9ChB:SFRM[EPhwE_q*9G}Fy(4Rh+pLpbYJvMST4WSYRpRmrMt@xKBL/f{tu]]-6d@10mkPN1E)1)Hn:JJVL46Utq?MJ$E4JG&46g}q(K;EXSMy0f9z-A2cSiv)(cQqy!M?1yRF9gH%v#/E05/f*AG?N}6:75,iLw{bUfW;TvUF-d]2S#[g/}_3eWBdVdfZVxar66fxKQA{=e@z_AfFy5R])Rrvk0L##F;SLemXmf+G-:2w*nj-8X7=cE3w!q@WWbafuR,mUh$m}fU=}W2$KHXe0P{y$7
-SMTP_HOST=mail.jsdq.pw
+SMTP_HOST= correo@correos.com
 SMTP_PORT=26
-SMTP_USER =noreply@jsdq.pw
-SMTP_PASS =@x%jV+YwM^!)
-FRONTEND_URL=http://localhost:5173
-PORT=3000
+SMTP_USER = corrreoPassword
+SMTP_PASS = P3SSWORD
+FRONTEND_URL=https://sistemasaep.com
+PORT= 3000
 GOOGLE_API_KEY=AIzaSyB_gqQ0PXdFIw2Z4Q312VjbETN8Npq-TBQ
 ```
 
@@ -232,14 +232,14 @@ GOOGLE_API_KEY=AIzaSyB_gqQ0PXdFIw2Z4Q312VjbETN8Npq-TBQ
 | `NODE_ENV`            | `development`                                        | Define el entorno de ejecución. Puede ser `development` o `production`.         |
 | `DB_HOST`             | `localhost`                                          | Dirección del host donde corre MySQL (normalmente local en desarrollo).         |
 | `DB_USER`             | `root`                                               | Usuario de la base de datos MySQL.                                              |
-| `DB_PASS`             | `123456`                                             | Contraseña para acceder a MySQL.                                                |
+| `DB_PASS`             | `PassWordBD`                                             | Contraseña para acceder a MySQL.                                                |
 | `DB_NAME`             | `sistema_seguimiento`                                | Nombre de la base de datos que usará el sistema.                                |
 | `SECRET_JWT_KEY`      | `raN{...}W2$KHXe0P{y$7`                              | Clave secreta usada para firmar los tokens JWT. Debe ser segura y privada.      |
-| `SMTP_HOST`           | `correos.com`                           | Servidor SMTP para enviar correos electrónicos.                                 |
+| `SMTP_HOST`           | `corrreoPassword.com`                           | Servidor SMTP para enviar correos electrónicos.                                 |
 | `SMTP_PORT`           | `26`                                                 | Puerto usado por el servidor SMTP (normalmente 25, 465, 587 o personalizado).   |
-| `SMTP_USER`           | `codigos@correos.com`                  | Correo usado como remitente para enviar notificaciones.                         |
-| `SMTP_PASS`           | `password112`                                       | Contraseña del correo SMTP. **Debe mantenerse segura.**                         |
-| `FRONTEND_URL`        | `http://localhost:5173`                              | URL del frontend. Usado por el backend para redirecciones o CORS.               |
+| `SMTP_USER`           | `corrreoPassword`                  | Correo usado como remitente para enviar notificaciones.                         |
+| `SMTP_PASS`           | `P3SSWORD`                                       | Contraseña del correo SMTP. **Debe mantenerse segura.**                         |
+| `FRONTEND_URL`        | `https://sistemasaep.com`                              | URL del frontend. Usado por el backend para redirecciones o CORS.               |
 | `PORT`                | `3000`                                               | Puerto en el que corre el servidor backend.                                     |
 | `GOOGLE_API_KEY`      | `AIzaSyB_gqQ0...`                                     | Clave de API de Google para servicios como Maps o Drive.                        |
 
