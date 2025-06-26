@@ -246,6 +246,9 @@ GOOGLE_API_KEY=AIzaSyB_gqQ0PXdFIw2Z4Q312VjbETN8Npq-TBQ
 
 Guarda con `Ctrl + S`.
 
+> 💡 **Sugerencia:** Personaliza los campos como `DB_HOST`, `DB_USER`, `DB_PASS`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, , `FRONTEND_URL` y `GOOGLE_API_KEY` con tus propias credenciales y claves privadas.
+
+
 ### Frontend (`frontend/.env`)
 
 Crea un archivo `.env` y agrega:
