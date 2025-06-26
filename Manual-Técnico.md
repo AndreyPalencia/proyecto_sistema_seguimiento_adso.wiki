@@ -283,9 +283,19 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 
 ## 📂 Documentación del Código Fuente
 
-![]()
-![]()
-![]()
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/CarpetasPrincipalesFrontend.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/CarpetasPrincipalesBackend.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes2.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes3.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosBackendImportantes.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosBackendImportantes2.png)
 ### 🖥️ Frontend (`/frontend`)
 
 #### `public/`
