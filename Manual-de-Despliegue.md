@@ -269,7 +269,7 @@ Guarda con `Ctrl + S`.
 > Utiliza las credenciales del usuario administrador que se inserta automáticamente desde el script SQL de la base de datos.
 
 
-### Frontend (`frontend/.env`)
+## Frontend (`frontend/.env`)
 
 ### 📁 1. Variables de entorno del Frontend (`/frontend`)
 
@@ -318,7 +318,7 @@ Guarda con `Ctrl + S`.
 
 ---
 
-### 🗄️ CÓMO INSTANCIAR LA BASE DE DATOS DEL SISTEMA
+# 🗄️ CÓMO INSTANCIAR LA BASE DE DATOS DEL SISTEMA
 
 ## ⚙️ Configuración inicial de la base de datos
 
@@ -383,15 +383,29 @@ Guarda con `Ctrl + S`.
 
 ---
 
-## ▶️ CÓMO EJECUTAR EL SISTEMA
+## ▶️ CÓMO EJECUTAR EL SISTEMA PARA VERIFICAR SU DESPLIEGUE
 
 1. Abre Visual Studio Code.
 2. Abre terminal en `frontend` y `server`.
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/EjecucionBackend.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/EjecucionFrontend.png)
+
 3. Ejecuta en cada terminal:
 
 ```bash
 npm run dev
 ```
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/EjecucionBackend2.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/EjecucionFrontend2.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/EjecucionBackend3.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/EjecucionFrontend3.png)
+
 ---
 
 ## 🔐 INGRESO AL SISTEMA
