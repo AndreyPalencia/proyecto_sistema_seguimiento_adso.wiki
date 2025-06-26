@@ -96,16 +96,22 @@ Sigue los siguientes pasos para clonar el proyecto desde GitHub usando **GitHub 
 
 ### 3. Copia el enlace bajo la pestaña `HTTPS`
 
-
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT3.png)
 
 ### 4. Abre la aplicación **GitHub Desktop**
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT4.png)
 
 > Si no la tienes instalada, puedes descargarla desde:  
 👉 [https://desktop.github.com](https://desktop.github.com)
 
 ### 5. En el menú, ve a `File > Clone Repository...`
 
-> 🖼️ *[Imagen aquí: menú File > Clone repository]*
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT5.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT6.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ClonarRepositorioByDevGIT7.png)
 
 ### 6. En el campo de URL, pega el enlace del repositorio
 
