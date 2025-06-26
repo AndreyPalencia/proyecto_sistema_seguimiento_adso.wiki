@@ -156,8 +156,6 @@ Una vez abierto, el proyecto debe tener la siguiente estructura:
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio5.png)
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio5.png)
-
 3. Se abrirá una terminal en la parte inferior. Escribe el siguiente comando:
 
 ```bash
@@ -176,13 +174,14 @@ npm install
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio8.png)
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio9.png)
 
 3. Se abrirá una terminal en la parte inferior. Escribe el siguiente comando:
 
 ```bash
 npm install
 ```
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio9.png)
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/Repositorio10.png)
 
