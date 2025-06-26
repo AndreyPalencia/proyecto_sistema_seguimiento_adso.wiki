@@ -285,17 +285,6 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 
 ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/CarpetasPrincipalesFrontend.png)
 
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/CarpetasPrincipalesBackend.png)
-
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes.png)
-
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes2.png)
-
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes3.png)
-
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosBackendImportantes.png)
-
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosBackendImportantes2.png)
 ### 🖥️ Frontend (`/frontend`)
 
 #### `public/`
@@ -321,6 +310,9 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 
 ### 🖧 Backend (`/server`)
 
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/CarpetasPrincipalesBackend.png)
+
+
 | Carpeta             | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
 | `authentication/`   | Lógica de login, validación de usuarios, generación y verificación de JWT. |
@@ -339,6 +331,11 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 ### 🧾 Archivos Clave del Proyecto
 
 #### 🟦 Frontend:
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosBackendImportantes.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosBackendImportantes2.png)
+
 - `ProtectedRoute`: protege rutas privadas según el rol.
 - `RouteLoader`: carga datos necesarios antes de renderizar la ruta.
 - `useLoadDataOnRouteMatch`: sincroniza datos con rutas dinámicas.
@@ -346,6 +343,13 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 - `Axios`: configuración general para llamadas a la API.
 
 #### 🟨 Backend:
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes2.png)
+
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes3.png)
+
 - `base_datos.js`: configuración de Sequelize y conexión MySQL.
 - `multerConfig.js`: configuración del middleware Multer para manejo de archivos.
 - `loginUser.js`: autenticación y generación de token.
