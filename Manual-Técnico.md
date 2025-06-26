@@ -21,7 +21,7 @@ El propósito de este manual técnico es proporcionar una guía detallada sobre 
 
 ## 🔄 Descripción de Procesos
 
-A continuación, se describen los principales procesos funcionales del sistema **Seguimiento al Aprendiz**, basados en la gestión de fichas, aprendices, agendamientos, seguimiento y descarga de reportes.
+A continuación, se describen los principales procesos funcionales del sistema **Sistema de Seguimiento al Aprendiz Etapa Practica**, basados en la gestión de fichas, aprendices, agendamientos, seguimiento y descarga de reportes.
 
 ---
 
@@ -345,6 +345,17 @@ A continuación, se describen los principales procesos funcionales del sistema *
 | globals                     | ^15.14.0    | Define variables globales reconocidas por ESLint                  |
 | vite                        | ^6.1.0      | Empaquetador y servidor de desarrollo ultrarrápido                |
 
+---
+
+## 🧱 Arquitectura del Sistema
+
+El sistema está compuesto por una arquitectura de tipo **cliente-servidor** dividida en dos grandes módulos: **frontend** y **backend**, los cuales se comunican mediante una API REST y canales de WebSocket.
+
+### 🔸 Estructura General
+
+[Frontend - React + Vite] ←→ [Backend - Node.js + Express + Sequelize] ←→ [Base de Datos MySQL]
+↑
+[Socket.IO]
 ---
 
 ## 📂 Documentación del Código Fuente
