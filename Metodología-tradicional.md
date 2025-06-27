@@ -1,4 +1,4 @@
-
+# Instructor
 | Actor             | Función                                         | Curso Normal de los Eventos                                                                                                     | Curso Alternativo de los Eventos                                                                                                    |
 |-------------------|-------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | Super Administrador| Ingresar al sistema                             | El sistema permite acceso con usuario y contraseña correctos; deniega el acceso si no son correctos.                           | “Revise sus credenciales de acceso”. Restablecer contraseña y envío de confirmación por correo.                                    |
