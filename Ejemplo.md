@@ -1,0 +1,1 @@
+![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/ArchviosFrontendImportantes.png)
