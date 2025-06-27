@@ -1,4 +1,4 @@
-# Instructor
+# Super administrador
 | Actor             | Función                                         | Curso Normal de los Eventos                                                                                                     | Curso Alternativo de los Eventos                                                                                                    |
 |-------------------|-------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | Super Administrador| Ingresar al sistema                             | El sistema permite acceso con usuario y contraseña correctos; deniega el acceso si no son correctos.                           | “Revise sus credenciales de acceso”. Restablecer contraseña y envío de confirmación por correo.                                    |
@@ -73,3 +73,4 @@
 | Aprendiz  | Subir firma electrónica                           | El sistema debe captar una firma física al medio digital.                                                                           | Mostrar: “Recargue la página”. Mostrar: “El peso del archivo supera el límite permitido, intente cargar un archivo menor al límite”.           |
 | Aprendiz  | Descargar documentos                              | El sistema debe mostrar un botón para descargar los archivos subidos.                                                               | Mostrar: “Ha ocurrido un error al descargar el archivo, inténtelo otra vez”. Mostrar: “Recargue la página”.                                    |
 | Aprendiz  | Salir del sistema                                 | El sistema debe mostrar un botón para salir del sistema.                                                                            | —                                                                                                                                              |
+# 
