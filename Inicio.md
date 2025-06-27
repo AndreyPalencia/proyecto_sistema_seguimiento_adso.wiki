@@ -1,1 +1,0 @@
-![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/mockups_imagenes/1.%20Ingreso%20al%20sistema.png)
