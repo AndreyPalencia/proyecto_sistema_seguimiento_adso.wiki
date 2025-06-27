@@ -1,2 +1,2 @@
-1) Inicio ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/mockups_imagenes/1.%20Ingreso%20al%20sistema.png)
-2) Visualización Usuario ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/mockups_imagenes/2.%20Visualizacion%20de%20usuarios.png)
+# 1) Inicio ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/mockups_imagenes/1.%20Ingreso%20al%20sistema.png)
+# 2) Visualización Usuario ![](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/blob/main/wiki_imagenes/mockups_imagenes/2.%20Visualizacion%20de%20usuarios.png)
