@@ -1,14 +1,14 @@
 # Requerimientos Funcionales y Requerimientos No Funcionales
 
-## DESCRIPCIÓN GENERAL DEL REQUERIMIENTO
+## Descripción General del Requerimiento
 
 Los usuarios del sistema tendrán la capacidad de realizar las diferentes acciones de crear, visualizar, modificar, eliminar, listar, buscar, generar reportes y demás acciones descritas más adelante sobre las bitácoras, los usuarios, agendamientos de visitas, observaciones, seguimiento a las bitácoras y documentos subidos al sistema; dependiendo del rol que ocupen en el sistema.
 
 ---
 
-## REQUERIMIENTOS FUNCIONALES
+## Requerimientos Funcionales
 
-### TABLA DE CARACTERIZACIÓN - ACTORES DEL SISTEMA
+### Tabla de Caracterización - Actores del Sistema
 
 | **ID**     | **NOMBRES**                   |
 |------------|-------------------------------|
@@ -18,7 +18,7 @@ Los usuarios del sistema tendrán la capacidad de realizar las diferentes accion
 
 ---
 
-### REQUERIMIENTOS FUNCIONALES RF – Actor `SU_ADMIN`
+### Requerimientos Funcionales RF – Actor `SU_ADMIN`
 
 
 | **ID** | **Requerimiento** | **Descripción** |
@@ -75,6 +75,183 @@ Los usuarios del sistema tendrán la capacidad de realizar las diferentes accion
 | RFSU_ADMIN50 | Descargar documentos | El sistema de permitir descargar los documentos subidos en el sistema, dependiendo de su rol. |
 | RFSU_ADMIN51 | Descargar certificados por ficha | El sistema debe permitir descargar en comprimible una carpeta con el nombre y número de programa de formación, con subcarpetas con los nombres de los aprendices relacionados a la ficha, donde cada carpeta contiene los documentos de certificación. |
 | RFSU_ADMIN52 | Salir del sistema | El sistema debe de contar con un botón para salir del sistema. |
+
+| ID      | Requerimiento               | Descripción                                                                                                         |
+|---------|-----------------------------|---------------------------------------------------------------------------------------------------------------------|
+| RFAPR01 | Ingresar al sistema         | El sistema debe estar en la capacidad de permitir el acceso al sistema por medio de contraseña y usuario de ser correctos, sino son correctos el sistema denegara el acceso |
+| RFAPR02 | Visualizar datos de su cuenta | El sistema debe mostrar un formulario con toda la información de la cuenta del usuario                             |
+| RFAPR03 | Modificar datos de su cuenta | El sistema debe de mostrar un formulario con toda la información de la cuenta del usuario, con la habilitación de los campos para realizar la edición |
+| RFAPR04 | Solicitar visita | El sistema debe mostrar un formulario para solicitar una visita con: nombre del aprendiz, número de ficha, fecha, número y nombre del programa de formación. Luego debe enviarse por correo y notificar al instructor. |
+| RFAPR05 | Modificar visita | El sistema permitirá modificar los datos de la solicitud de la visita antes de ser enviada por correo. |
+| RFAPR06 | Visualizar observaciones | El sistema mostrará las observaciones visibles realizadas por el instructor. |
+| RFAPR07 | Subir bitácora al sistema | El sistema debe mostrar un formulario para subir la bitácora realizada por el aprendiz, con fecha de entrega y en formatos como imagen, Excel, PDF o Word. |
+| RFAPR08 | Listar bitácoras | El sistema estará en la capacidad de mostrar una lista con todas las bitácoras ya subidas por el aprendiz. |
+| RFAPR09 | Visualizar bitácoras entregadas | El sistema debe mostrar un formulario con la información de la bitácora entregada. |
+| RFAPR10 | Modificar bitácoras entregadas | El sistema debe mostrar un formulario con la información de la bitácora entregada, permitir subir una versión modificada y agregar observaciones. |
+| RFAPR11 | Subir documentos para certificación | El sistema debe permitir subir los documentos necesarios para certificación: carta laboral, prueba TyT, certificado APE SENA, documento de identidad, evidencia de carnet destruido y seguimiento etapa productiva. |
+| RFAPR12 | Visualizar documentos subidos para certificación | El sistema debe permitir visualizar los documentos subidos para la certificación. |
+| RFAPR13 | Modificar documentos subidos para certificación | El sistema debe permitir modificar los documentos subidos por el aprendiz para la certificación. |
+| RFAPR14 | Visualizar fecha de envío de documentos | El sistema debe mostrar la fecha de envío de documentos de certificación de los aprendices de una ficha al área correspondiente. |
+| RFAPR15 | Descargar documentos | El sistema debe permitir descargar los documentos subidos, dependiendo del rol del usuario. |
+| RFAPR16 | Subir firma electrónica | El sistema debe estar en la capacidad de captar un PDF con la firma para diligenciamiento de documentos. |
+| RFAPR17 | Salir del sistema | El sistema debe contar con un botón para salir del sistema. |
+
+| ID | REQUERIMIENTO | DESCRIPCIÓN |
+|----|---------------|-------------|
+| RFINSDS01 | Ingresar al sistema | El sistema debe permitir el acceso mediante usuario y contraseña válidos. En caso contrario, debe denegar el acceso. |
+| RFINSDS02 | Visualizar datos de su cuenta | El sistema debe mostrar un formulario con toda la información de la cuenta del usuario. |
+| RFINSDS03 | Modificar datos de su cuenta | El sistema debe mostrar un formulario con la información de la cuenta del usuario, habilitando los campos para edición. |
+| RFINSDS04 | Subir fichas al sistema | El sistema debe permitir cargar fichas y almacenar su información en la base de datos. |
+| RFINSDS05 | Visualizar fichas | El sistema debe mostrar una tabla dinámica con la información de los usuarios relacionados a una ficha. |
+| RFINSDS06 | Modificar fichas | El sistema debe permitir modificar la tabla dinámica que muestra la ficha. |
+| RFINSDS07 | Archivar fichas | El sistema debe permitir asignar el estado "archivado" a una ficha para optimizar la gestión de la información activa. |
+| RFINSDS08 | Listar los aprendices | El sistema debe listar todos los aprendices relacionados con las fichas del instructor en una tabla dinámica. |
+| RFINSDS09 | Buscar usuarios | El sistema debe listar usuarios según criterios: tipo/documento, número ficha, nombre/apellido, teléfono; respetando roles. |
+| RFINSDS10 | Crear aprendiz | El sistema debe permitir crear un usuario aprendiz con datos como nombre, documento, ficha, empresa, entre otros. |
+| RFINSDS11 | Visualizar datos del aprendiz | El sistema debe mostrar un formulario con toda la información del aprendiz solicitado. |
+| RFINSDS12 | Modificar datos del aprendiz | El sistema debe mostrar un formulario editable con la información del aprendiz. |
+| RFINSDS13 | Visualizar bitácoras entregadas | El sistema debe mostrar un formulario con la información de la bitácora entregada. |
+| RFINSDS14 | Solicitar bitácora corregida | El sistema debe notificar al aprendiz para subir una nueva versión de la bitácora. |
+| RFINSDS15 | Listar las bitácoras | El sistema debe listar todos los seguimientos a bitácoras de un aprendiz en una tabla dinámica. |
+| RFINSDS16 | Crear observaciones | El sistema debe permitir crear observaciones de texto sin límite, con fecha de creación. |
+| RFINSDS17 | Visualizar observaciones | El sistema debe permitir visualizar observaciones y otorgar visibilidad a los aprendices. |
+| RFINSDS18 | Modificar observaciones | El sistema debe permitir modificar las observaciones realizadas. |
+| RFINSDS19 | Eliminar observaciones | El sistema debe mostrar un botón para eliminar una observación. |
+| RFINSDS20 | Notificar confirmación de visita | El sistema debe notificar al aprendiz cuando una visita es aceptada, incluyendo sus detalles. |
+| RFINSDS21 | Agendar visitas | El sistema debe contar con un formulario para agendar visitas y almacenar los datos correspondientes. |
+| RFINSDS22 | Agendar visitas en Google Calendar | El sistema debe sincronizar agendamientos con el calendario de Google del instructor. |
+| RFINSDS23 | Visualizar agendamiento | El sistema debe mostrar un formulario con la información del agendamiento de visita. |
+| RFINSDS24 | Visualizar agendamientos en calendario | El sistema debe mostrar un calendario con todas las visitas agendadas. |
+| RFINSDS25 | Modificar agendamiento de visita | El sistema debe mostrar un formulario editable con la información del agendamiento. |
+| RFINSDS26 | Eliminar agendamiento de visita | El sistema debe permitir eliminar el agendamiento de visita en la base de datos. |
+| RFINSDS27 | Cambiar estado de la visita | El sistema debe permitir cambiar el estado de la visita (realizado, no realizado, cancelado). |
+| RFINSDS28 | Mostrar visitas | El sistema debe mostrar todas las visitas relacionadas al aprendiz en su perfil. |
+| RFINSDS29 | Visualizar documentos para certificación | El sistema debe permitir visualizar los documentos subidos por el aprendiz. |
+| RFINSDS30 | Agregar fecha de envío de documentos | El sistema debe permitir programar una fecha de envío de documentos por parte del instructor. |
+| RFINSDS31 | Visualizar fecha de envío de documentos | El sistema debe mostrar la fecha de envío de documentos a los aprendices. |
+| RFINSDS32 | Notificar confirmación de certificación | El sistema debe notificar a todos los aprendices de una ficha sobre el envío de sus documentos. |
+| RFINSDS33 | Generar reportes | El sistema debe generar reportes según datos seleccionados y filtros aplicados, exportables a PDF o Excel. |
+| RFINSDS34 | Reporte de aprendices sin visitas | El sistema debe generar un reporte de aprendices sin visitas en 2 meses (o tiempo definido por el evaluador). |
+| RFINSDS35 | Reporte de agendamientos pasados | El sistema debe generar un reporte de aprendices con visitas agendadas no realizadas. |
+| RFINSDS36 | Reporte GFPI_F | El sistema debe generar el reporte GFPI_F para uno o varios aprendices, incluyendo planeación, seguimiento y evaluación. |
+| RFINSDS37 | Visualizar reporte GFPI_F | El sistema debe permitir visualizar los reportes GFPI_F realizados. |
+| RFINSDS38 | Modificar reporte GFPI_F | El sistema debe permitir editar un reporte GFPI_F existente. |
+| RFINSDS39 | Eliminar reporte GFPI_F | El sistema debe permitir eliminar un reporte GFPI_F. |
+| RFINSDS40 | Generar ruta de aprendices por zona | El sistema debe generar una ruta entre puntos considerando la ubicación de los aprendices. |
+| RFINSDS41 | Subir firma electrónica | El sistema debe permitir subir un PDF con la firma para diligenciar documentos. |
+| RFINSDS42 | Descargar documentos | El sistema debe permitir descargar documentos subidos, según el rol del usuario. |
+| RFINSDS43 | Descargar documentos de certificación por ficha | El sistema debe permitir descargar carpetas comprimidas por ficha, con subcarpetas por aprendiz. |
+| RFINSDS44 | Salir del sistema | El sistema debe contar con un botón para cerrar sesión. |
+
+# Requerimientos No Funcionales (RNF)
+
+| ID     | REQUERIMIENTO                            | DESCRIPCIÓN |
+|--------|------------------------------------------|-------------|
+| RNF01  | Interfaz responsiva                      | El sistema debe estar en la capacidad de ajustar las dimensiones de las interfaces según la visualización de los dispositivos (computadoras, tablets, dispositivos móviles). |
+| RNF02  | Imagen corporativa de la empresa         | El sistema debe contener dentro de las interfaces principales las imágenes alusivas del SENA. |
+| RNF03  | Tipografías y tamaño de la letra         | El sistema debe contar con un tipo y tamaño de letra determinado y coherente con la información suministrada. |
+| RNF04  | Usabilidad y navegabilidad del sistema   | Facilidad del uso de menús, apartados de información, lecturas sencillas sin necesidad de ayuda o lectura de los manuales de uso. |
+| RNF05  | Portabilidad                             | El sistema debe estar en la capacidad de ejecutarse en dispositivos móviles y web. |
+| RNF06  | Seguridad                                 | El sistema debe contar con la verificación de los datos de acceso al sistema por parte de los usuarios. |
+| RNF07  | Validación de datos                      | El sistema debe estar en la capacidad de validar e indicar la obligatoriedad de los campos a llenar en los formularios; así como el tipo de caracteres admitidos y archivos compatibles. |
+| RNF08  | Fiabilidad de datos                      | El sistema debe estar en la capacidad de actualizar los datos en la base de datos sin tener una pérdida de datos. |
+| RNF09  | Documentación                            | Documentación detallada y comprensiva sobre el uso del sistema por medio de manuales de usuario. |
+| RNF10  | Atajos de teclado                        | El sistema debe contener atajos por teclado para realizar ciertas acciones sencillas o de usabilidad. |
+| RNF11  | Ingreso por primera vez a la plataforma  | Cuando el usuario ingresa por primera vez al aplicativo su usuario y contraseña es su número de identificación. Al ingresar, el sistema debe mostrar un formulario de cambio de contraseña que no puede ser omitido. |
+| RNF12  | Soporte                                  | El sistema debe contar con un apartado de ayudas por si el usuario desconoce cómo realizar alguna acción, y que en este apartado se muestren soluciones a los posibles inconvenientes que se pueden presentar en el sistema. |
+| RNF13  | Gestión centralizada de notificaciones   | El sistema debe contar con un módulo de notificaciones centralizado que gestione todas las notificaciones internas y externas (correos electrónicos). Debe ser capaz de registrar cada notificación generada, incluyendo detalles como el tipo de evento que la desencadena, la fecha y hora de envío, el estado (enviado, error, pendiente) y el destinatario. |
+| RNF14  | Personalización de notificaciones        | El módulo debe permitir la personalización de los mensajes de notificación, de manera que se adapten al evento específico, incluyendo nombre del usuario, tipo de acción realizada y fecha del evento. |
+
+# Aspectos que No Incluye la Solución
+
+- La aplicación no funcionará en entorno de escritorio.
+- No se realizarán las bitácoras dentro del sistema.
+- No se realizará el proceso de certificaciones.
+
+---
+
+# Tecnologías y Herramientas - Aplicación Servidor
+
+| Categoría                        | Herramientas / Tecnologías           |
+|----------------------------------|--------------------------------------|
+| Lenguajes de Programación        | JavaScript, HTML, CSS                |
+| Frameworks                       | React                                |
+| Base de Datos                    | MySQL                                |
+| Plataforma                       | Web                                  |
+| Entorno de Desarrollo (IDE)      | Visual Studio Code                   |
+
+---
+
+# Tecnologías y Herramientas - Aplicación Móvil Android
+
+**Nota:** Aún no se han definido específicamente. Se recomienda incluir:
+
+- Lenguajes de programación (ej. Kotlin, Java, Dart)
+- Base de datos local (ej. SQLite, Room, Hive)
+- IDE (ej. Android Studio)
+- Frameworks (opcional: React Native, Flutter)
+
+---
+
+# Requerimientos de Infraestructura
+
+| Recurso       | Especificación         |
+|---------------|------------------------|
+| Servidor      | PowerEdge R7525        |
+
+---
+
+# Requerimientos de Seguridad
+
+- Acceso mediante login.
+- Encriptación de la información en la base de datos.
+- Realizar copias de seguridad frecuentemente.
+- Control de acceso y permisos por usuario.
+- Garantizar protocolos de protección de datos para evitar modificaciones no autorizadas.
+
+---
+
+# Plan de Trabajo del Proyecto
+
+| Etapa         | Actividad Principal / Secundaria                                                                 | Fecha Inicio | Fecha Fin   | Responsables                                                                 | Recursos                                   |
+|---------------|--------------------------------------------------------------------------------------------------|--------------|-------------|------------------------------------------------------------------------------|--------------------------------------------|
+| Requerimientos| Diseñar instrumentos, entrevistas, informe de requerimientos, mapa y ficha de procesos           | 10/04/2023   | 15/12/2023  | Johan, Julián, Samuel, Gian Franco                                          | Computadores, Office, IDE, hojas           |
+| Análisis      | Modelado de UML, informes, diagramas de flujo, pseudocódigo, arquitectura de diseño              | 10/04/2023   | 05/04/2024  | Johan, Julián, Samuel, Gian Franco                                          | Computadores, Office, herramientas UML     |
+| Diseño        | Prototipos, mockups, diagramas de componentes y aplicaciones distribuidas                        | 04/2024      | 06/2024     | Johan, Julián, Samuel, Gian Franco                                          | Computadores, Office, IDE                  |
+| Desarrollo    | Construcción del sistema de información y base de datos                                          | 11/2024      | 07/2025     | Johan, Julián, Samuel, Gian Franco                                          | Computadores, Office, IDE                  |
+| Pruebas       | Pruebas funcionales y de integración                                                             | 11/2024      | 07/2025     | Johan, Julián, Samuel, Gian Franco                                          | Computadores, herramientas de testing      |
+| Implantación  | Montaje en el servidor, entrega de documentación y manuales de usuario                          | 04/2025      | 07/2025     | Johan, Julián, Samuel, Gian Franco                                          | Computadores, Office, documentación        |
+
+---
+
+# Equipo de Trabajo
+
+| Nombre                         | Rol      | Entidad | Disponibilidad |
+|--------------------------------|----------|---------|----------------|
+| Johan Andrey Palencia Ramirez | Aprendiz | SENA    | Tiempo completo |
+| Julian David Guzman Hurtado   | Aprendiz | SENA    | Tiempo completo |
+| Gian Franco Londoño           | Aprendiz | SENA    | Tiempo completo |
+| Samuel Jaramillo Ramirez      | Aprendiz | SENA    | Tiempo completo |
+
+---
+
+# Riesgos del Proyecto
+
+| Riesgo                                      | Descripción                                                                                                  | Probabilidad | Impacto | Acción Correctiva                                                                                         | Responsable                           |
+|---------------------------------------------|--------------------------------------------------------------------------------------------------------------|--------------|---------|-------------------------------------------------------------------------------------------------------------|----------------------------------------|
+| Retraso en desarrollo                       | Problemas personales o demoras en entregas.                                                                  | Media        | Alta    | Pausar el desarrollo hasta resolver inconvenientes.                                                        | Todo el equipo                         |
+| Retraso en transcripción                    | Transcripción de entrevista más lenta de lo esperado.                                                        | Media        | Alta    | Distribuir la tarea entre varios integrantes.                                                              | Todo el equipo                         |
+| Falta de segunda entrevista                 | No se realiza una segunda reunión para validar requerimientos.                                               | Media        | Alta    | Solicitar activamente una segunda entrevista al cliente.                                                  | Todo el equipo                         |
+| Falta de documentación                      | Partes del sistema no están documentadas o la documentación es incompleta.                                   | Alta         | Alta    | Asignar responsable claro para completar toda la documentación.                                            | Todo el equipo                         |
+| Abandono de un miembro                      | Un integrante deja el proyecto por razones personales o profesionales.                                       | Media        | Alta    | Compartir avances diariamente. Redistribuir actividades si un miembro se retira.                          | Todo el equipo                         |
+| Cambios de requerimientos por parte cliente | Cliente desea modificar funcionalidades después del desarrollo.                                              | Alta         | Alta    | Acordar un alcance claro al inicio del proyecto y registrarlo por escrito.                                | Todo el equipo                         |
+
+---
+
+
+
+
+
 
 
 
