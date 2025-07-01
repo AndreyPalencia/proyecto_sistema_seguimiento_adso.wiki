@@ -39,6 +39,3 @@ Desarrollado con **Node.js**, **React**, **Express** y **MySQL (Sequelize)**.
 Desarrollado por **AndreyPalencia**, **Samuel Jaramillo**, **Gian Franco**, **Jualian** y colaboradores.
 
 ---
-
-> Puedes modificar los títulos de las páginas según lo que vayas agregando a la wiki y el enfoque de tu proyecto.  
-> Si necesitas ayuda creando alguna sección específica o el contenido de alguna de estas páginas, dime cuál y te ayudo a redactarla.
