@@ -1,4 +1,5 @@
-# 📘 Bienvenido a la Wiki del Proyecto **Sistema de Seguimiento ADSO**
+# 📘 Bienvenido a la Wiki del Proyecto **Sistema de Seguimiento al Aprendiz en Etapa Practica
+**
 
 Este sistema de información permite el seguimiento al aprendiz en etapa productiva del SENA.  
 Desarrollado con **Node.js**, **React**, **Express** y **MySQL (Sequelize)**.
