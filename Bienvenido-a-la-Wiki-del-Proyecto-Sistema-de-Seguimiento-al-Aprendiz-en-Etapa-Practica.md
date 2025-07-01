@@ -36,7 +36,7 @@ Desarrollado con **Node.js**, **React**, **Express** y **MySQL (Sequelize)**.
 
 ## 🙌 Créditos
 
-Desarrollado por **AndreyPalencia**, Samuel Jaramillo, Gian Franco, Jualian y colaboradores.
+Desarrollado por **AndreyPalencia**, **Samuel Jaramillo**, **Gian Franco**, **Jualian** y colaboradores.
 
 ---
 
