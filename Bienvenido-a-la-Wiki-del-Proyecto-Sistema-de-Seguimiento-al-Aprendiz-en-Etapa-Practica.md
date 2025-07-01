@@ -21,26 +21,22 @@ Desarrollado con **Node.js**, **React**, **Express** y **MySQL (Sequelize)**.
 
 ## 📑 Contenido de la Wiki
 
-- [⚙️ Instalación y configuración](#)
+- [⚙️ Instalación y configuración](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/wiki/Manual-de-Instalaci%C3%B3n-o-Despliegue)
 - [🧭 Guía de uso](#)
-- [🧱 Estructura del sistema](#)
-- [💡 Funcionalidades principales](#)
-- [❓ Preguntas frecuentes](#)
-- [🕒 Bitácora de cambios](#)
-- [🔗 Enlaces importantes](#)
+- [🧱 Estructura del sistema](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/wiki/Manual-T%C3%A9cnico)
+- [💡 Funcionalidades principales](https://github.com/AndreyPalencia/proyecto_sistema_seguimiento_adso/wiki/Requerimientos-Funcionales-y-Requerimientos-No-Funcionales#requerimientos-funcionales-y-requerimientos-no-funcionales)
 
 ---
 
 ## 🔗 Enlaces Importantes
 
-- [📁 Repositorio principal](#)
-- [🐞 Reportar un issue](#)
+- [📁 Repositorio documentación](https://github.com/AndreyPalencia/doc_proyecto_saep)
 
 ---
 
 ## 🙌 Créditos
 
-Desarrollado por **AndreyPalencia** y colaboradores.
+Desarrollado por **AndreyPalencia**, Samuel Jaramillo, Gian Franco, Jualian y colaboradores.
 
 ---
 
