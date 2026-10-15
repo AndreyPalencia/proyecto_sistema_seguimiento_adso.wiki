@@ -285,7 +285,7 @@ Guarda con `Ctrl + S`.
 ### 📁 1. Variables de entorno del Frontend (`/frontend`)
 
 1. Abre Visual Studio Code.
-2. En el explorador lateral, haz clic derecho sobre la carpeta `server`.
+2. En el explorador lateral, haz clic derecho sobre la carpeta `frontend`.
 3. Selecciona la opción crear nuevo archivo o new File
 4. Nombra el archivo `.env`
 
