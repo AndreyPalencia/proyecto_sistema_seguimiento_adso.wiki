@@ -21,7 +21,7 @@ Este manual de instalación está diseñado para guiar paso a paso la configurac
 - Memoria RAM: 8 GB  
 - Disco Duro: 5 GB de espacio libre  
 - Sistema Operativo: Windows 10 (64 bits) o superior  
-- Conectividad: Puerto disponible para localhost (puertos 4000 y 5173)
+- Conectividad: Puerto disponible para localhost (puertos 4000, 3000 y 5173)
 
 ### Requisitos Recomendados
 
@@ -232,9 +232,9 @@ SMTP_HOST= correo@correos.com
 SMTP_PORT=26
 SMTP_USER = corrreoPassword
 SMTP_PASS = P3SSWORD
-FRONTEND_URL=https://sistemasaep.com
+FRONTEND_URL= https://sistemasaep.com
 PORT= 3000
-GOOGLE_API_KEY=AI_L.UiukN9sJnYXCuEAiq8M!VE_zaSy
+GOOGLE_API_KEY= AI_L.UiukN9sJnYXCuEAiq8M!VE_zaSy
 ```
 
 
