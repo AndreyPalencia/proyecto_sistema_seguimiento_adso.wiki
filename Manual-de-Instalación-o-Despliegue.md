@@ -245,14 +245,14 @@ GOOGLE_API_KEY=AI_L.UiukN9sJnYXCuEAiq8M!VE_zaSy
 | `DB_USER`             | `root`                                               | Usuario de la base de datos MySQL.                                              |
 | `DB_PASS`             | `PassWordBD`                                             | Contraseña para acceder a MySQL.                                                |
 | `DB_NAME`             | `sistema_seguimiento`                                | Nombre de la base de datos que usará el sistema.                                |
-| `SECRET_JWT_KEY`      | `raN{...}W2$KHXe0P{y$7`                              | Clave secreta usada para firmar los tokens JWT. Debe ser segura y privada.      |
+| `SECRET_JWT_KEY`      | `h7Z!9xQ#2mK$vL5&`                              | Clave secreta usada para firmar los tokens JWT. Debe ser segura y privada.      |
 | `SMTP_HOST`           | `corrreoPassword.com`                           | Servidor SMTP para enviar correos electrónicos.                                 |
 | `SMTP_PORT`           | `26`                                                 | Puerto usado por el servidor SMTP (normalmente 25, 465, 587 o personalizado).   |
 | `SMTP_USER`           | `corrreoPassword`                  | Correo usado como remitente para enviar notificaciones.                         |
 | `SMTP_PASS`           | `P3SSWORD`                                       | Contraseña del correo SMTP. **Debe mantenerse segura.**                         |
 | `FRONTEND_URL`        | `https://sistemasaep.com`                              | URL del frontend. Usado por el backend para redirecciones o CORS.               |
 | `PORT`                | `3000`                                               | Puerto en el que corre el servidor backend.                                     |
-| `GOOGLE_API_KEY`      | `AIzaSyB_gqQ0...`                                     | Clave de API de Google para servicios como Maps o Drive.                        |
+| `GOOGLE_API_KEY`      | `AI_L.UiukN9s...`                                     | Clave de API de Google para servicios como Maps o Drive.                        |
 
 
 Guarda con `Ctrl + S`.
