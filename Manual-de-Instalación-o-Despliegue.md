@@ -227,14 +227,14 @@ DB_HOST = localhost
 DB_USER = root
 DB_PASS = PassWordBD
 DB_NAME = sistema_seguimiento
-SECRET_JWT_KEY = raN{h)LtaDii2iD9ChB:SFRM[EPhwE_q*9G}Fy(4Rh+pLpbYJvMST4WSYRpRmrMt@xKBL/f{tu]]-6d@10mkPN1E)1)Hn:JJVL46Utq?MJ$E4JG&46g}q(K;EXSMy0f9z-A2cSiv)(cQqy!M?1yRF9gH%v#/E05/f*AG?N}6:75,iLw{bUfW;TvUF-d]2S#[g/}_3eWBdVdfZVxar66fxKQA{=e@z_AfFy5R])Rrvk0L##F;SLemXmf+G-:2w*nj-8X7=cE3w!q@WWbafuR,mUh$m}fU=}W2$KHXe0P{y$7
+SECRET_JWT_KEY = h7Z!9xQ#2mK$vL5&pW9*eR3@bN1_tY8%uI4=oP7[xZ2]
 SMTP_HOST= correo@correos.com
 SMTP_PORT=26
 SMTP_USER = corrreoPassword
 SMTP_PASS = P3SSWORD
 FRONTEND_URL=https://sistemasaep.com
 PORT= 3000
-GOOGLE_API_KEY=AIzaSyB_gqQ0PXdFIw2Z4Q312VjbETN8Npq-TBQ
+GOOGLE_API_KEY=AI_L.UiukN9sJnYXCuEAiq8M!VE_zaSy
 ```
 
 
