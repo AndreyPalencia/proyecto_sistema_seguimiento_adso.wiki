@@ -228,13 +228,13 @@ DB_USER = root
 DB_PASS = PassWordBD
 DB_NAME = sistema_seguimiento
 SECRET_JWT_KEY = h7Z!9xQ#2mK$vL5&pW9*eR3@bN1_tY8%uI4=oP7[xZ2]
-SMTP_HOST= correo@correos.com
-SMTP_PORT=26
+SMTP_HOST = correo@correos.com
+SMTP_PORT = 26
 SMTP_USER = corrreoPassword
 SMTP_PASS = P3SSWORD
-FRONTEND_URL= https://sistemasaep.com
+FRONTEND_URL = https://sistemasaep.com
 PORT= 3000
-GOOGLE_API_KEY= AI_L.UiukN9sJnYXCuEAiq8M!VE_zaSy
+GOOGLE_API_KEY = AI_L.UiukN9sJnYXCuEAiq8M!VE_zaSy
 ```
 
 
@@ -296,9 +296,9 @@ Guarda con `Ctrl + S`.
 Una vez creado el archivo .env, copia y pega las siguientes variables. Aquí se explica qué significa cada una:
 
 ```env
-VITE_APP_BACKEND_API_URL=https://apiandrey.jsebastiandq.com
+VITE_APP_BACKEND_API_URL=http://localhost:3000/api
 VITE_APP_MODE=development   
-VITE_APP_SOCKET_URL=https://apiandrey.jsebastiandq.com
+VITE_APP_SOCKET_URL=http://localhost:3000
 ```
 | Variable                   | Valor (Ejemplo)                 | ¿Para qué sirve?                                                                 |
 |----------------------------|----------------------------------|----------------------------------------------------------------------------------|
