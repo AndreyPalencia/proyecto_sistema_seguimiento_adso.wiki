@@ -245,7 +245,7 @@ GOOGLE_API_KEY=AI_L.UiukN9sJnYXCuEAiq8M!VE_zaSy
 | `DB_USER`             | `root`                                               | Usuario de la base de datos MySQL.                                              |
 | `DB_PASS`             | `PassWordBD`                                             | Contraseña para acceder a MySQL.                                                |
 | `DB_NAME`             | `sistema_seguimiento`                                | Nombre de la base de datos que usará el sistema.                                |
-| `SECRET_JWT_KEY`      | `h7Z!9xQ#2mK$vL5&`                              | Clave secreta usada para firmar los tokens JWT. Debe ser segura y privada.      |
+| `SECRET_JWT_KEY`      | `h7Z!9xQ#2mK$vL5&...22]`                              | Clave secreta usada para firmar los tokens JWT. Debe ser segura y privada.      |
 | `SMTP_HOST`           | `corrreoPassword.com`                           | Servidor SMTP para enviar correos electrónicos.                                 |
 | `SMTP_PORT`           | `26`                                                 | Puerto usado por el servidor SMTP (normalmente 25, 465, 587 o personalizado).   |
 | `SMTP_USER`           | `corrreoPassword`                  | Correo usado como remitente para enviar notificaciones.                         |
